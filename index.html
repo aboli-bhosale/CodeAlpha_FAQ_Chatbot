@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQ Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>FAQ Chatbot</h2>
+    <form method="post">
+        <input type="text" name="question" placeholder="Ask a question" required>
+        <button type="submit">Ask</button>
+    </form>
+
+    {% if response %}
+        <p><b>Bot:</b> {{ response }}</p>
+    {% endif %}
+</body>
+</html>
